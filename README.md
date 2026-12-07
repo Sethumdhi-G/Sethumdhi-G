@@ -21,9 +21,10 @@ Travelling the world of tech and experimenting with front end, back end and syst
 ---
 
 ### 🚀 Featured Projects:
+* **[Clash - AI agent](https://github.com/Sethumdhi-G/Clash-ai-agent)** An AI assistant that checks work shifts against personal commitments.
 * **[Sales Dashboard](https://github.com/Sethumdhi-G/Sales-dashboard)**: Modular Java system for inventory and stock management logic.
 * **[AI code-reviewer](https://github.com/Sethumdhi-G/AI_code_reviewer)**: Collaborations with AI systems(Claude)
-* **[Clash - AI agent](https://github.com/Sethumdhi-G/Clash-ai-agent)** An AI assistant that checks work shifts against personal commitments.
+
 ---
 
 ### 📊 GitHub Stats:
