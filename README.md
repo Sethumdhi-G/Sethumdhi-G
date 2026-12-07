@@ -5,12 +5,12 @@
 Travelling the world of tech and experimenting with front end, back end and systems. AI and ML is a new found interest.
 ---
 
-### 🌐 Socials:
+### Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sethumdhi-gamage-0935a9363/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BUaUZvTEkTuCkaQp0BLOjpA%3D%3D)
 
 ---
 
-### 💻 My Tech Stack:
+### My Tech Stack:
 
 **Languages:**
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -23,8 +23,7 @@ Travelling the world of tech and experimenting with front end, back end and syst
 ### 🚀 Featured Projects:
 * **[Sales Dashboard](https://github.com/Sethumdhi-G/Sales-dashboard)**: Modular Java system for inventory and stock management logic.
 * **[AI code-reviewer](https://github.com/Sethumdhi-G/AI_code_reviewer)**: Collaborations with AI systems(Claude)
-* **[Safe Route -Lite](https://github.com/Sethumdhi-G/AI_code_reviewer](https://github.com/Sethumdhi-G/SafeRoute-Lite )**: For a safer walk around campus
-
+* **[Clash - AI agent](https://github.com/Sethumdhi-G/Clash-ai-agent)** An AI assistant that checks work shifts against personal commitments.
 ---
 
 ### 📊 GitHub Stats:
